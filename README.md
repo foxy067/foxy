@@ -2,7 +2,7 @@
 <strong>🦊 𝔽𝕆𝕏𝕐 𝔹𝕆𝕋</strong>
     <br>
   <a href="https://git.io/typing-svg"> 
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=50&pause=1000&color=ff6600&center=true&width=910&height=100&lines=FOXY+BOT;Smart+WhatsApp+Bot;Powered+by+AI" alt="Typing SVG" style="font-size: 50px;"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=50&pause=1000&color=ff6600&center=true&width=910&height=100&lines=FOXY+BOT;Smart+WhatsApp+Bot;Powered+by+FOXY+TECH" alt="Typing SVG" style="font-size: 50px;"/>
   </a> 
 </div> 
 
@@ -18,14 +18,14 @@
 </div>
 
 <p align="center">
-  <i>🦊 Smart. Fast. Powerful.</i>
+  <i>🦊 Smart. Fast. Powerful. Forged by FOXY TECH.</i>
 </p>
 
 
 <div align="center">    
 <strong> FORK REPO </strong>
     <br>
-  <a href="https://github.com/WOLVAREX/FOXY" target="_blank">
+  <a href="https://github.com/foxy067/foxy" target="_blank">
     <img src="https://img.shields.io/badge/Fork%20Repo-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=darkblue&color=darkorange" alt="FORK REPO"/>
   </a>
 </div>
@@ -34,7 +34,7 @@
 <div align="center">
 <strong> SESSION PAIR </strong>
     <br>
-  <a href="foxypair.xwolf.space" target="_blank">
+  <a href="https://foxy.pairsite.space" target="_blank">
     <img src="https://img.shields.io/badge/Pair%20Code-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkblue&color=darkgreen" alt="PAIR"/>
   </a>
 </div>
@@ -43,7 +43,7 @@
 <p align="center">  
 <strong> DOWNLOAD ZIP </strong>
     <br>
-    <a href="https://github.com/WOLVAREX/FOXY/archive/refs/heads/main.zip" target="_blank">
+    <a href="https://github.com/foxy067/foxy/archive/refs/heads/main.zip" target="_blank">
         <img alt="Download zip" src="https://img.shields.io/badge/DOWNLOAD%20ZIP-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkorange&color=darkgreen"/>
     </a>
 </p>
@@ -59,6 +59,6 @@
 <br>
 <div align="center"> 
   <a href="https://git.io/typing-svg"> 
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=50&pause=1000&color=ff6600&center=true&width=910&height=100&lines=FOXY+BOT;Forged+in+Fire;Powered+by+AI;Enhanced+by+Fox+Spirit" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=50&pause=1000&color=ff6600&center=true&width=910&height=100&lines=FOXY+BOT;Forged+in+Fire;Powered+by+AI;Enhanced+by+Fox+Spirit;FOXY+TECH+%F0%9F%A6%8A" alt="Typing SVG" />
   </a> 
 </div>
