@@ -7,7 +7,7 @@
 </div> 
 
 <p align="center">
-  <img style="width: 500px; height: 500px; border-radius: 20px; box-shadow: 0 0 30px #ff6600, 0 0 50px rgba(255, 102, 0, 0.3);" src="https://i.ibb.co/B5yqnN6H/Chat-GPT-Image-May-22-2026-03-34-34-PM.png" alt="Foxy Bot" />
+  <img style="width: 500px; height: 500px; border-radius: 20px; box-shadow: 0 0 30px #ff6600, 0 0 50px rgba(255, 102, 0, 0.3);" src="https://i.ibb.co/7tnX4Yk2/866fc256d34f.jpg" alt="Foxy Bot" />
 </p>
 
 <div align="center">
