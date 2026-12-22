@@ -5,7 +5,7 @@
   "keywords": ["whatsapp", "bot", "foxy", "baileys", "session", "foxytech"],
   "repository": "https://github.com/WOLVAREX/FOXY.git",
   "scripts": {
-    "start": "node --no-warnings --experimental-global-webcrypto index.js"
+    "start": "node --no-warnings --expose-gc --max-old-space-size=192 --max-semi-space-size=8 --experimental-global-webcrypto index.js"
   },
   "env": {
     "SESSION_ID": {
