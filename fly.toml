@@ -34,7 +34,7 @@ primary_region = "jnb"   # Johannesburg — change to your nearest region
   cpus = 1
 
 [processes]
-  bot = "node --no-warnings --expose-gc --max-old-space-size=1024 --max-semi-space-size=64 --experimental-global-webcrypto fox.js"
+  bot = "node --no-warnings --expose-gc --max-old-space-size=192 --max-semi-space-size=8 --experimental-global-webcrypto index.js"
 
 # Persistent volume — mounts to /home/runner/workspace so .bkp settings persist
 [[mounts]]
