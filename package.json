@@ -38,7 +38,7 @@
     "@google/generative-ai": "^0.24.1",
     "@hapi/boom": "^10.0.1",
     "@iamtraction/google-translate": "^2.0.1",
-    "wolfsocket": "1.0.1",
+    "wolfsocket": "1.1.9",
     "adm-zip": "^0.5.17",
     "axios": "^1.14.0",
     "better-sqlite3": "^12.8.0",
