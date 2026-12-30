@@ -1,4 +1,4 @@
-// FOXY BOT loader v2.3.2 (067 / peace channel)
+// FOXY BOT loader v2.3.3 (067 / peace channel)
 //
 // Downloads the current production FOXY BOT build from the FOXY gateway
 // and runs it in-process. Command files inside the build are sealed
@@ -419,7 +419,7 @@ async function download() {
       headers: {
         authorization: 'Bearer ' + KEY,
         accept: 'application/zip',
-        'user-agent': 'foxy-bot-loader/2.3.2',
+        'user-agent': 'foxy-bot-loader/2.3.3',
       },
       redirect: 'follow',
     });
