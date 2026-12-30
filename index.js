@@ -40,10 +40,8 @@ try {
     if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
   }
 } catch {}
-if (!process.env.SESSION_ID) {
-  fail('SESSION_ID is not set. Pair your number at https://foxy.pairsite.space, ' +
-    'then set SESSION_ID (and OWNER_NUMBER) in your host environment/config vars and redeploy.');
-}
+// No SESSION_ID is fine: the bot's own startup menu handles pairing
+// (connect now / clear session / input session in .env).
 
 // Download key for the peace channel, baked in encoded (same scheme as
 // the fork loader). It only gates distribution of the sealed build.
